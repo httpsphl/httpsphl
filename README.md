@@ -1,56 +1,38 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=DDDD&size=35&center=true&vCenter=true&width=1000&lines=Hello,+welcome!;I'm+Phelipe+Lorran,+Full+Stack+Dev+%26+Designer.)](https://git.io/typing-svg)
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+    <img src="assets/header.svg" alt="Phelipe Lorran, developer and designer" width="100%">
+  </picture>
+</div>
 
-- 🔭 I'm currently building **[Botloft](https://github.com/httpsphl/botloft)** - a crew of AI Agents that stays on and works together on your Windows PC (Rust + Tauri + React)
-- 🌱 I'm currently learning **Rust** and **Windows internals**
-- 🎨 I design what I build: interfaces, motion and product
-- 📫 How to reach me: **euphelipelorran@gmail.com**
+<br>
+
+Hi, I'm Phelipe. I live in Ribeirão Preto, Brazil, and I usually handle both parts of a project: I draw the screens in Figma and then build them, most of the time with Next.js and TypeScript. My client work is mostly sites and systems for healthcare, under my own brand, **Lorran Dev**.
 
 <div align="center">
   <a href="https://github.com/httpsphl/botloft">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/pin/?username=httpsphl&repo=botloft&theme=dark"/>
-  </a>
-  <a href="https://github.com/httpsphl">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=httpsphl&theme=dark&layout=compact"/>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/botloft-mobile.svg">
+    <img src="assets/botloft.svg" alt="Botloft: AI agents that stay on and work together on your Windows PC" width="100%">
+  </picture>
   </a>
 </div>
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://www.linkedin.com/in/phelipel/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a> &nbsp;
-</p>
+<br>
 
-<h2 align="center">Languages:</h2>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" alt="typescript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" alt="lua" width="40" height="40"/>
-</p>
+Lately I've been learning **Rust** and how **Windows** works under the hood, mostly because Botloft needs both.
 
-<h2 align="center">Frontend:</h2>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="tailwindcss" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tauri/tauri-original.svg" alt="tauri" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="vite" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-</p>
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg">
+    <img src="assets/stack.svg" alt="Stack: TypeScript, Rust, Python, JavaScript, Java, Lua, React, Next.js, Tailwind, Tauri, Vite, GSAP, Node.js, Postgres, SQLite, Prisma, Drizzle, Figma, Remotion, Git, GitHub Actions, Windows" width="100%">
+  </picture>
+</div>
 
-<h2 align="center">Backend & Data:</h2>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-</p>
+<br>
 
-<h2 align="center">Design & Tools:</h2>
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" alt="git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="github actions" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" alt="windows" width="40" height="40"/>
+  <a href="mailto:euphelipelorran@gmail.com">euphelipelorran@gmail.com</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/phelipel/">LinkedIn</a>
 </p>
